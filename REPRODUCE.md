@@ -1,6 +1,6 @@
 # How this repository was made (Ettingen (city))
 
-This file is written by the build on 2026-11-25, the day the source data was retrieved.
+This file is written by the build on 2026-12-09, the day the source data was retrieved.
 
 ## Sources
 
@@ -32,7 +32,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `5-5-1` | Feuerwehr-Reglement | 1 | 2014-01-01 to 2014-01-01 |
 | `5-5-1-1` | Verordnung zum Feuerwehr-Reglement | 1 | 2014-05-01 to 2014-05-01 |
 | `6-3-1` | Reglement über die Erhebung der Gemeindesteuern | 1 | 2001-01-24 to 2001-01-24 |
-| `6-4-1` | Gebührenordnung | 1 | 2017-09-18 to 2017-09-18 |
+| `6-4-1` | Gebührenordnung | 2 | 2017-09-18 to 2026-12-07 |
 | `6-6-1` | Verordnung über die Benutzung der «Schul- und Sportanlage Hintere Matten» | 1 | 2024-07-01 to 2024-07-01 |
 | `6-6-2` | Verordnung über die Benutzung der «Sportanlage Toggesematt» | 1 | 2024-07-01 to 2024-07-01 |
 | `6-6-3` | Verordnung über die Benutzung «bisheriges Werkhofareal» | 1 | 2024-07-01 to 2024-07-01 |
@@ -67,21 +67,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `5-3-1-1` | Statuten Zweckverband Bevölkerungs- und Zivilschutz Leimental | 1 | 2003-01-01 to 2003-01-01 |
 | `7-1-2` | Teilzonenplan «Kammermatten – Toggessenmatten»: Teilzonenreglement | 1 | 2010-03-30 to 2010-03-30 |
 
-The build made 52 commits:
+The build made 53 commits:
 
 | Commits | Kind |
 | ---: | --- |
 | 13 | baseline texts where the record starts |
-| 39 | named laws, court decisions and treaties |
+| 40 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
 | 0 | corrections to the existing record |
 | 0 | printing or layout changes |
 
 Other counts:
-- 0 commits on the branch `zukunft`: laws not yet in force on 2026-11-25.
+- 0 commits on the branch `zukunft`: laws not yet in force on 2026-12-09.
 - 0 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 56 laws in the record.
-- 83 tags.
+- 57 laws in the record.
+- 85 tags.
 
 ## Dates
 
@@ -93,7 +93,7 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `fcbeea7efca9ddfbe930915a11998e14f32f67df72dd3ae6a8d61296e88477ea` (774607 bytes).
+- Corpus: sha256 `02d06d1fe5cd0231bcaab72ac2fc3974b7c50ca60bf007475178967780cc0a53` (800337 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
 - Python 3.14.0; git version 2.52.0.windows.1.
 
