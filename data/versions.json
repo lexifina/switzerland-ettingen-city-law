@@ -307,12 +307,21 @@
    "versions": [
     {
      "from": "2017-09-18",
+     "to": "2026-12-06",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 30,
+     "source_url": "https://ettingen.tlex.ch/api/de/texts_of_law/6.4-1/versions/98",
+     "sha256": "7abb0dd33ead91261fce78ac6aeaa4fc655095b642e81bc255ba224692a81fa7"
+    },
+    {
+     "from": "2026-12-07",
      "to": null,
      "status": "in force",
      "text_as_of": null,
-     "units": 30,
+     "units": 29,
      "source_url": "https://ettingen.tlex.ch/api/de/texts_of_law/6.4-1",
-     "sha256": "fdca2bbb1dbef3e5e319bad2c82468d5ee54936d8957bfbff339c6d51d6e41cf"
+     "sha256": "bb4cf1e6693f1f29fbb632fcf14e0382f575a93cb97f97d9eb2849d40607a743"
     }
    ]
   },
