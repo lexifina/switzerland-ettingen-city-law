@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:31:54Z",
+ "generated": "2026-12-09T16:23:00Z",
  "latest": {
   "lexwork-ettingen-city|switzerland/basel-landschaft/ettingen/acts": {
    "attempt": 1,
@@ -14,49 +14,67 @@
    },
    "census": {
     "checked": 8,
-    "current": 51,
+    "current": 50,
     "gone": 0,
     "held": 51,
     "not_at_source": 9,
     "out_of_scope": 4,
-    "pending": 0,
+    "pending": 1,
     "repo": 51,
     "source_in_scope": 51
    },
-   "check_id": "ch-lexwork-ettingen-city-20261208T054903Z",
-   "commits": null,
+   "check_id": "ch-lexwork-ettingen-city-20261209T154347Z",
+   "commits": {
+    "count": 2,
+    "from": "be640c692e3f5fb044314543bbc662d28cd46a3d",
+    "to": "055a887eaf69b639cdeccbd4b7275eb4420f6f93"
+   },
    "corpus": "switzerland/basel-landschaft/ettingen/acts",
    "error": null,
-   "finished": "2026-12-08T05:49:23Z",
+   "finished": "2026-12-09T15:44:17Z",
    "flags": [],
    "gap": 9,
    "note": "ettingen.tlex.ch: index of 64 acts (64 in force); held 51; 0 in force and in scope not held yet, 4 out of scope (land-use plans, concessions, directives, forms: as the builder), 9 published only as PDF; 8 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "6.4-1"
+    ],
     "removed": []
    },
-   "requests": 16,
+   "requests": 17,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "6.4-1"
+    ],
     "removed": []
    },
    "snapshot": "64 entries, 64 in force (ettingen.tlex.ch)",
    "source": "lexwork-ettingen-city",
-   "started": "2026-12-08T05:49:03Z",
+   "started": "2026-12-09T15:43:47Z",
    "unexplained": 0,
    "update": {
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "6-4-1"
+     ],
+     "new_acts": []
+    },
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
     "nothing_new": 0,
-    "parts": [],
+    "parts": [
+     "95-watch-20261209-001.json"
+    ],
     "pdf_only": 0,
-    "re_read": 0,
+    "re_read": 1,
     "unreadable": 0
    },
    "verify": {
@@ -65,12 +83,12 @@
     "held": 51,
     "method": "each act compared this check (8 of 51: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from ettingen.tlex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {
-     "50-pdf-erlasse-01.json": 1
+     "60-q303-teilzonenreglement.json": 1
     },
     "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
     "ok": true,
     "swept": 8,
-    "versions_checked": 7,
+    "versions_checked": 8,
     "versions_differ": 0
    }
   }
