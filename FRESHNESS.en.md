@@ -8,8 +8,8 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Ettingen: systematic collection (ettingen.tlex.ch) · `switzerland/basel-landschaft/ettingen/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-09 15:44 UTC**.
-- Acts held here: 51; current at the source: 50; changed at the source since the version held here: 1; no longer at the source: 0.
+- The official source last read and every act held here checked against it: **2026-12-10 00:12 UTC**.
+- Acts held here: 51; current at the source: 51; changed at the source since the version held here: 0; no longer at the source: 0.
 - Compared with the source in this read: 8 of the 51 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 9 (held here, no longer at the source: 9); with no reason: 0.
 
