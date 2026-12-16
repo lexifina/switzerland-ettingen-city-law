@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Ettingen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-15 15:06 UTC, Ettingen: Systematische Sammlung (ettingen.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-16 15:06 UTC, Ettingen: Systematische Sammlung (ettingen.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,15 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-16 15:06](checks/2026-12.md#ch-lexwork-ettingen-city-20261216t150623z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 14:06](checks/2026-12.md#ch-lexwork-ettingen-city-20261216t140629z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 13:06](checks/2026-12.md#ch-lexwork-ettingen-city-20261216t130624z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 12:06](checks/2026-12.md#ch-lexwork-ettingen-city-20261216t120627z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 11:06](checks/2026-12.md#ch-lexwork-ettingen-city-20261216t110624z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 10:06](checks/2026-12.md#ch-lexwork-ettingen-city-20261216t100624z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 09:06](checks/2026-12.md#ch-lexwork-ettingen-city-20261216t090627z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 08:06](checks/2026-12.md#ch-lexwork-ettingen-city-20261216t080656z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-16 05:27](checks/2026-12.md#ch-lexwork-ettingen-city-20261216t052739z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-15 15:06](checks/2026-12.md#ch-lexwork-ettingen-city-20261215t150622z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-15 14:06](checks/2026-12.md#ch-lexwork-ettingen-city-20261215t140623z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-15 13:06](checks/2026-12.md#ch-lexwork-ettingen-city-20261215t130624z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
