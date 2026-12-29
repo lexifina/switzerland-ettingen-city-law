@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-26T21:26:53Z",
+ "generated": "2026-12-29T15:08:57Z",
  "latest": {
   "lexwork-ettingen-city|switzerland/basel-landschaft/ettingen/acts": {
-   "attempt": 1,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-ettingen-city-20261226T212431Z",
+   "check_id": "ch-lexwork-ettingen-city-20261229T150633Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/ettingen/acts",
    "error": "RuntimeError: switzerland-ettingen-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-26T21:24:33Z",
+   "finished": "2026-12-29T15:06:35Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-ettingen-city",
-   "started": "2026-12-26T21:24:31Z",
+   "started": "2026-12-29T15:06:33Z",
    "unexplained": 0,
    "verify": null
   }
