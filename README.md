@@ -14,58 +14,58 @@ The text is in German, exactly as the municipality publishes it.
 
 | Folder | Act | Versions | History |
 | --- | --- | ---: | --- |
-| `1-1-1-go/` | Gemeindeordnung (SRS 1.1-1) | 1 | as enacted, 1 January 2013 |
-| `1-2-1/` | Verordnung über die Kommunikation und Information (SRS 1.2-1) | 1 | as enacted, 14 January 2019 |
-| `1-4-1/` | Verordnung über das amtliche Informationsblatt zu Gemeindewahlen nach dem Mehrheitswahlverfahren (SRS 1.4-1) | 1 | as enacted, 1 December 2023 |
-| `1-6-1/` | Verwaltungs- und Organisationsreglement (SRS 1.6-1) | 1 | one version (the oldest available), 27 August 2025 |
-| `1-6-1-1/` | Geschäftsordnung des Gemeinderates (SRS 1.6-1.1) | 1 | as enacted, 23 March 2015 |
-| `1-6-2-behordenreglement/` | Reglement über Rechte, Pflichten und Entschädigung von Behörden, Organen und Nebenfunktionen (SRS 1.6-2) | 1 | as enacted, 1 January 2015 |
-| `1-6-3/` | Verordnung zu den Kommissionen (SRS 1.6-3) | 1 | as enacted, 1 November 2024 |
-| `1-7-1/` | Personalreglement (SRS 1.7-1) | 1 | as enacted, 1 January 2015 |
-| `1-7-1-1/` | Personalverordnung (SRS 1.7-1.1) | 1 | one version (the oldest available), 1 June 2021 |
-| `4-1-1-feb-reglement/` | Reglement über die familienergänzende Kinderbetreuung und die frühe Förderung der deutschen Sprache (SRS 4.1-1) | 1 | as enacted, 1 August 2021 |
-| `4-1-1-1-feb-verordnung/` | Verordnung zum Reglement über die familienergänzende Kinderbetreuung und die frühe Förderung der deutschen Sprache (SRS 4.1-1.1) | 1 | as enacted, 10 August 2021 |
-| `4-8-1/` | Verordnung über Gemeindebeiträge an Ettinger Vereine (SRS 4.8-1) | 1 | as enacted, 1 September 2014 |
-| `5-1-1/` | Polizeireglement (SRS 5.1-1) | 1 | one version (the oldest available), 1 December 2020 |
-| `5-1-1-1/` | Verordnung zum Polizeireglement (SRS 5.1-1.1) | 1 | one version (the oldest available), 1 December 2020 |
-| `5-5-1/` | Feuerwehr-Reglement (SRS 5.5-1) | 1 | as enacted, 1 January 2014 |
-| `5-5-1-1/` | Verordnung zum Feuerwehr-Reglement (SRS 5.5-1.1) | 1 | as enacted, 1 May 2014 |
-| `6-3-1/` | Reglement über die Erhebung der Gemeindesteuern (SRS 6.3-1) | 1 | as enacted, 24 January 2001 |
-| `6-4-1/` | Gebührenordnung (SRS 6.4-1) | 1 | as enacted, 18 September 2017 |
-| `6-6-1/` | Verordnung über die Benutzung der «Schul- und Sportanlage Hintere Matten» (SRS 6.6-1) | 1 | as enacted, 1 July 2024 |
-| `6-6-2/` | Verordnung über die Benutzung der «Sportanlage Toggesematt» (SRS 6.6-2) | 1 | as enacted, 1 July 2024 |
-| `6-6-3/` | Verordnung über die Benutzung «bisheriges Werkhofareal» (SRS 6.6-3) | 1 | as enacted, 1 July 2024 |
-| `6-6-4/` | Verordnung über die Benutzung des Theoriesaals im Feuerwehrmagazin (SRS 6.6-4) | 1 | as enacted, 15 January 2001 |
-| `6-8-1/` | Verordnung zum Beschaffungswesen (SRS 6.8-1) | 1 | as enacted, 1 April 2016 |
-| `7-1-1/` | Zonenreglement Siedlung (SRS 7.1-1) | 1 | one version (the oldest available), 14 May 2019 |
-| `7-1-3/` | Zonenreglement Landschaft (SRS 7.1-3) | 1 | as enacted, 30 May 2011 |
-| `7-1-4/` | Reglement über die Ersatzabgabe für nicht realisierbare Parkplätze in der Kernzone (SRS 7.1-4) | 1 | as enacted, 2 May 2006 |
-| `7-3-1/` | Reglement über die Feuerungskontrolle (SRS 7.3-1) | 1 | as enacted, 30 June 2024 |
-| `7-3-2/` | Reglement über die Förderung von Solaranlagen (SRS 7.3-2) | 1 | as enacted, 1 February 2008 |
-| `7-4-3-1/` | Wasser-Reglement (SRS 7.4.3-1) | 1 | one version (the oldest available), 1 January 2024 |
-| `7-4-3-2/` | Abwasser-Reglement (SRS 7.4.3-2) | 1 | one version (the oldest available), 1 January 2024 |
-| `7-4-4-1/` | Abfallreglement (SRS 7.4.4-1) | 1 | one version (the oldest available), 29 August 2025 |
-| `7-4-4-1-1/` | Verordnung über die dezentrale Kompostierung (SRS 7.4.4-1.1) | 1 | as enacted, 22 September 1992 |
-| `7-6-1/` | Strassen-Reglement (SRS 7.6-1) | 1 | one version (the oldest available), 13 April 2010 |
-| `7-6-2/` | Reklamereglement (SRS 7.6-2) | 1 | as enacted, 22 January 2010 |
-| `7-6-2-1/` | Reklame-Verordnung (SRS 7.6-2.1) | 1 | one version (the oldest available), 18 February 2019 |
-| `7-7-1/` | Reglement über das nächtliche Dauerparkieren auf öffentlichem Grund (SRS 7.7-1) | 1 | as enacted, 1 January 2022 |
-| `7-7-1-1/` | Verordnung zum Reglement über das nächtliche Dauerparkieren auf öffentlichem Grund (SRS 7.7-1.1) | 1 | as enacted, 1 January 2022 |
-| `8-2-1/` | Bestattungs- und Friedhofreglement (SRS 8.2-1) | 1 | as enacted, 14 December 2001 |
-| `8-2-1-1/` | Verordnung zum Bestattungs- und Friedhofreglement (SRS 8.2-1.1) | 1 | as enacted, 14 December 2001 |
-| `8-3-1/` | Reglement über die Hundehaltung (SRS 8.3-1) | 1 | as enacted, 2 June 2010 |
-| `8-7-1/` | Reglement über die Kinder- und Jugendzahnpflege (SRS 8.7-1) | 1 | as enacted, 1 January 2009 |
-| `8-7-1-1/` | Verordnung über die Subventionsbeiträge in der Kinder- und Jugendzahnpflege (SRS 8.7-1.1) | 1 | one version (the oldest available), 1 September 2024 |
-| `8-7-2/` | Reglement über Zusatzbeiträge nach dem Ergänzungsleistungsgesetz (SRS 8.7-2) | 1 | as enacted, 1 January 2024 |
-| `8-7-2-1/` | Verordnung zum Reglement über Zusatzbeiträge nach dem Ergänzungsleistungsgesetz (SRS 8.7-2.1) | 1 | as enacted, 1 January 2024 |
-| `8-7-3/` | Verordnung über Lagerbeiträge (SRS 8.7-3) | 1 | as enacted, 18 November 2013 |
-| `8-8-1/` | Verordnung über den Wohnungsexperten bzw. die Wohnungsexpertin (SRS 8.8-1) | 1 | as enacted, 1 April 2019 |
-| `8-8-2/` | Reglement über die Mietzinsbeiträge (SRS 8.8-2) | 1 | as enacted, 1 January 2024 |
-| `8-8-2-1/` | Verordnung zum Reglement über die Mietzinsbeiträge (SRS 8.8-2.1) | 1 | as enacted, 1 January 2024 |
-| `9-5-1/` | Verordnung über die Erteilung von Gelegenheitswirtschaftsbewilligungen und Freinachtbewilligungen (SRS 9.5-1) | 1 | as enacted, 1 September 2014 |
-| `5-3-1-1/` | Statuten Zweckverband Bevölkerungs- und Zivilschutz Leimental (SRS 5.3-1.1) | 1 | one version (the oldest available), 1 January 2003 |
+| `1/1-1-1-go/` | Gemeindeordnung (SRS 1.1-1) | 1 | as enacted, 1 January 2013 |
+| `1/1-2-1/` | Verordnung über die Kommunikation und Information (SRS 1.2-1) | 1 | as enacted, 14 January 2019 |
+| `1/1-4-1/` | Verordnung über das amtliche Informationsblatt zu Gemeindewahlen nach dem Mehrheitswahlverfahren (SRS 1.4-1) | 1 | as enacted, 1 December 2023 |
+| `1/1-6-1/` | Verwaltungs- und Organisationsreglement (SRS 1.6-1) | 1 | one version (the oldest available), 27 August 2025 |
+| `1/1-6-1-1/` | Geschäftsordnung des Gemeinderates (SRS 1.6-1.1) | 1 | as enacted, 23 March 2015 |
+| `1/1-6-2-behordenreglement/` | Reglement über Rechte, Pflichten und Entschädigung von Behörden, Organen und Nebenfunktionen (SRS 1.6-2) | 1 | as enacted, 1 January 2015 |
+| `1/1-6-3/` | Verordnung zu den Kommissionen (SRS 1.6-3) | 1 | as enacted, 1 November 2024 |
+| `1/1-7-1/` | Personalreglement (SRS 1.7-1) | 1 | as enacted, 1 January 2015 |
+| `1/1-7-1-1/` | Personalverordnung (SRS 1.7-1.1) | 1 | one version (the oldest available), 1 June 2021 |
+| `4/4-1-1-feb-reglement/` | Reglement über die familienergänzende Kinderbetreuung und die frühe Förderung der deutschen Sprache (SRS 4.1-1) | 1 | as enacted, 1 August 2021 |
+| `4/4-1-1-1-feb-verordnung/` | Verordnung zum Reglement über die familienergänzende Kinderbetreuung und die frühe Förderung der deutschen Sprache (SRS 4.1-1.1) | 1 | as enacted, 10 August 2021 |
+| `4/4-8-1/` | Verordnung über Gemeindebeiträge an Ettinger Vereine (SRS 4.8-1) | 1 | as enacted, 1 September 2014 |
+| `5/5-1-1/` | Polizeireglement (SRS 5.1-1) | 1 | one version (the oldest available), 1 December 2020 |
+| `5/5-1-1-1/` | Verordnung zum Polizeireglement (SRS 5.1-1.1) | 1 | one version (the oldest available), 1 December 2020 |
+| `5/5-5-1/` | Feuerwehr-Reglement (SRS 5.5-1) | 1 | as enacted, 1 January 2014 |
+| `5/5-5-1-1/` | Verordnung zum Feuerwehr-Reglement (SRS 5.5-1.1) | 1 | as enacted, 1 May 2014 |
+| `6/6-3-1/` | Reglement über die Erhebung der Gemeindesteuern (SRS 6.3-1) | 1 | as enacted, 24 January 2001 |
+| `6/6-4-1/` | Gebührenordnung (SRS 6.4-1) | 1 | as enacted, 18 September 2017 |
+| `6/6-6-1/` | Verordnung über die Benutzung der «Schul- und Sportanlage Hintere Matten» (SRS 6.6-1) | 1 | as enacted, 1 July 2024 |
+| `6/6-6-2/` | Verordnung über die Benutzung der «Sportanlage Toggesematt» (SRS 6.6-2) | 1 | as enacted, 1 July 2024 |
+| `6/6-6-3/` | Verordnung über die Benutzung «bisheriges Werkhofareal» (SRS 6.6-3) | 1 | as enacted, 1 July 2024 |
+| `6/6-6-4/` | Verordnung über die Benutzung des Theoriesaals im Feuerwehrmagazin (SRS 6.6-4) | 1 | as enacted, 15 January 2001 |
+| `6/6-8-1/` | Verordnung zum Beschaffungswesen (SRS 6.8-1) | 1 | as enacted, 1 April 2016 |
+| `7/7-1-1/` | Zonenreglement Siedlung (SRS 7.1-1) | 1 | one version (the oldest available), 14 May 2019 |
+| `7/7-1-3/` | Zonenreglement Landschaft (SRS 7.1-3) | 1 | as enacted, 30 May 2011 |
+| `7/7-1-4/` | Reglement über die Ersatzabgabe für nicht realisierbare Parkplätze in der Kernzone (SRS 7.1-4) | 1 | as enacted, 2 May 2006 |
+| `7/7-3-1/` | Reglement über die Feuerungskontrolle (SRS 7.3-1) | 1 | as enacted, 30 June 2024 |
+| `7/7-3-2/` | Reglement über die Förderung von Solaranlagen (SRS 7.3-2) | 1 | as enacted, 1 February 2008 |
+| `7/7-4-3-1/` | Wasser-Reglement (SRS 7.4.3-1) | 1 | one version (the oldest available), 1 January 2024 |
+| `7/7-4-3-2/` | Abwasser-Reglement (SRS 7.4.3-2) | 1 | one version (the oldest available), 1 January 2024 |
+| `7/7-4-4-1/` | Abfallreglement (SRS 7.4.4-1) | 1 | one version (the oldest available), 29 August 2025 |
+| `7/7-4-4-1-1/` | Verordnung über die dezentrale Kompostierung (SRS 7.4.4-1.1) | 1 | as enacted, 22 September 1992 |
+| `7/7-6-1/` | Strassen-Reglement (SRS 7.6-1) | 1 | one version (the oldest available), 13 April 2010 |
+| `7/7-6-2/` | Reklamereglement (SRS 7.6-2) | 1 | as enacted, 22 January 2010 |
+| `7/7-6-2-1/` | Reklame-Verordnung (SRS 7.6-2.1) | 1 | one version (the oldest available), 18 February 2019 |
+| `7/7-7-1/` | Reglement über das nächtliche Dauerparkieren auf öffentlichem Grund (SRS 7.7-1) | 1 | as enacted, 1 January 2022 |
+| `7/7-7-1-1/` | Verordnung zum Reglement über das nächtliche Dauerparkieren auf öffentlichem Grund (SRS 7.7-1.1) | 1 | as enacted, 1 January 2022 |
+| `8/8-2-1/` | Bestattungs- und Friedhofreglement (SRS 8.2-1) | 1 | as enacted, 14 December 2001 |
+| `8/8-2-1-1/` | Verordnung zum Bestattungs- und Friedhofreglement (SRS 8.2-1.1) | 1 | as enacted, 14 December 2001 |
+| `8/8-3-1/` | Reglement über die Hundehaltung (SRS 8.3-1) | 1 | as enacted, 2 June 2010 |
+| `8/8-7-1/` | Reglement über die Kinder- und Jugendzahnpflege (SRS 8.7-1) | 1 | as enacted, 1 January 2009 |
+| `8/8-7-1-1/` | Verordnung über die Subventionsbeiträge in der Kinder- und Jugendzahnpflege (SRS 8.7-1.1) | 1 | one version (the oldest available), 1 September 2024 |
+| `8/8-7-2/` | Reglement über Zusatzbeiträge nach dem Ergänzungsleistungsgesetz (SRS 8.7-2) | 1 | as enacted, 1 January 2024 |
+| `8/8-7-2-1/` | Verordnung zum Reglement über Zusatzbeiträge nach dem Ergänzungsleistungsgesetz (SRS 8.7-2.1) | 1 | as enacted, 1 January 2024 |
+| `8/8-7-3/` | Verordnung über Lagerbeiträge (SRS 8.7-3) | 1 | as enacted, 18 November 2013 |
+| `8/8-8-1/` | Verordnung über den Wohnungsexperten bzw. die Wohnungsexpertin (SRS 8.8-1) | 1 | as enacted, 1 April 2019 |
+| `8/8-8-2/` | Reglement über die Mietzinsbeiträge (SRS 8.8-2) | 1 | as enacted, 1 January 2024 |
+| `8/8-8-2-1/` | Verordnung zum Reglement über die Mietzinsbeiträge (SRS 8.8-2.1) | 1 | as enacted, 1 January 2024 |
+| `9/9-5-1/` | Verordnung über die Erteilung von Gelegenheitswirtschaftsbewilligungen und Freinachtbewilligungen (SRS 9.5-1) | 1 | as enacted, 1 September 2014 |
+| `5/5-3-1-1/` | Statuten Zweckverband Bevölkerungs- und Zivilschutz Leimental (SRS 5.3-1.1) | 1 | one version (the oldest available), 1 January 2003 |
 
-| `7-1-2/` | Teilzonenplan «Kammermatten – Toggessenmatten»: Teilzonenreglement (SRS 7.1-2) | 1 | current official change-marked text, 30 March 2010 |
+| `7/7-1-2/` | Teilzonenplan «Kammermatten – Toggessenmatten»: Teilzonenreglement (SRS 7.1-2) | 1 | current official change-marked text, 30 March 2010 |
 
 ## Source
 
