@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Ettingen only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-29 15:06 UTC, Ettingen: systematic collection (ettingen.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 15:06 UTC, Ettingen: systematic collection (ettingen.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,24 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:06](checks/2027-01.md#ch-lexwork-ettingen-city-20270102t150633z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 14:06](checks/2027-01.md#ch-lexwork-ettingen-city-20270102t140638z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 13:06](checks/2027-01.md#ch-lexwork-ettingen-city-20270102t130630z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 12:08](checks/2027-01.md#ch-lexwork-ettingen-city-20270102t120816z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-ettingen-city-20270102t110614z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 10:06](checks/2027-01.md#ch-lexwork-ettingen-city-20270102t100616z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 08:07](checks/2027-01.md#ch-lexwork-ettingen-city-20270102t080733z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 05:00](checks/2027-01.md#ch-lexwork-ettingen-city-20270102t050016z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-ettingen-city-20270101t140803z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 13:07](checks/2027-01.md#ch-lexwork-ettingen-city-20270101t130702z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-ettingen-city-20270101t120700z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-ettingen-city-20270101t110700z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-ettingen-city-20270101t100700z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-ettingen-city-20270101t090703z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-ettingen-city-20270101t080701z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 05:19](checks/2027-01.md#ch-lexwork-ettingen-city-20270101t051921z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 11:08](checks/2026-12.md#ch-lexwork-ettingen-city-20261231t110859z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 05:16](checks/2026-12.md#ch-lexwork-ettingen-city-20261231t051634z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 15:06](checks/2026-12.md#ch-lexwork-ettingen-city-20261229t150633z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 14:06](checks/2026-12.md#ch-lexwork-ettingen-city-20261229t140649z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 13:06](checks/2026-12.md#ch-lexwork-ettingen-city-20261229t130648z) | lexwork-ettingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -126,10 +144,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-06 05:52](checks/2026-12.md#ch-lexwork-ettingen-city-20261206t055214z) | lexwork-ettingen-city | 16 | 0 | 0 | 0 | 9 (0) | no change | — |
 | [2026-12-05 05:42](checks/2026-12.md#ch-lexwork-ettingen-city-20261205t054253z) | lexwork-ettingen-city | 16 | 0 | 0 | 0 | 9 (0) | no change | — |
 | [2026-12-04 05:45](checks/2026-12.md#ch-lexwork-ettingen-city-20261204t054523z) | lexwork-ettingen-city | 16 | 0 | 0 | 0 | 9 (0) | no change | — |
-| [2026-12-03 05:44](checks/2026-12.md#ch-lexwork-ettingen-city-20261203t054409z) | lexwork-ettingen-city | 16 | 0 | 0 | 0 | 9 (0) | no change | — |
-| [2026-12-02 05:40](checks/2026-12.md#ch-lexwork-ettingen-city-20261202t054021z) | lexwork-ettingen-city | 16 | 0 | 0 | 0 | 9 (0) | no change | — |
-| [2026-12-01 05:50](checks/2026-12.md#ch-lexwork-ettingen-city-20261201t055019z) | lexwork-ettingen-city | 16 | 0 | 0 | 0 | 9 (0) | no change | — |
-| [2026-11-30 05:44](checks/2026-11.md#ch-lexwork-ettingen-city-20261130t054426z) | lexwork-ettingen-city | 16 | 0 | 0 | 0 | 9 (0) | no change | — |
 
 ## Check it yourself
 
